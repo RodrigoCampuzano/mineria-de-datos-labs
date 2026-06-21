@@ -1,0 +1,19 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Configuración de la extensión / herramientas de Claude
+.claude/
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Sistema
+.DS_Store
+Thumbs.db
