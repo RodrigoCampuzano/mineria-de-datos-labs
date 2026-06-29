@@ -14,6 +14,14 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
+# Modelos / vectores preentrenados (pesados, se descargan al ejecutar)
+cc.*.bin
+cc.*.bin.gz*
+*.bin
+# Salidas de entrenamiento de HuggingFace Trainer
+out_cls/
+out_ner/
+
 # Sistema
 .DS_Store
 Thumbs.db
